@@ -2809,6 +2809,10 @@ hash = "4985df16c397e66f38ffcac40635a3c1f0c6448580b37f8cdc15ef902c59d312"
 metafile = true
 
 [[files]]
+file = "mods/GnKinetics-1.21.1-1.0m.jar"
+hash = "9f5e699b59282464aad038b88f89634b080fbee23a1e5dab5b7d954b4f10893b"
+
+[[files]]
 file = "mods/aeronautics-claims.pw.toml"
 hash = "631d4172a5c63832036ebd0561f9813863e60a79d49d2b8b1645f232b2028778"
 metafile = true
@@ -3449,6 +3453,10 @@ hash = "4ad227300807724ae33afe2d4ee08ca6a0176e462185b82c60844c72244b5911"
 metafile = true
 
 [[files]]
+file = "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+hash = "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914"
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "3287034ce859e94fb7ad5b70eddca49b626add332b6722d3cf66904cf36e87cf"
 metafile = true
@@ -3547,6 +3555,10 @@ metafile = true
 file = "mods/hypertubes.pw.toml"
 hash = "081dd9f977b3403d045085d30ecdd0d7064b0042e6b055636c2f119ce8b86936"
 metafile = true
+
+[[files]]
+file = "mods/i_architecture-0.1.1b.jar"
+hash = "295edfb0f3dec36bc294debe377425a9ad21f7ce98305ca9f7b03d4b0605a544"
 
 [[files]]
 file = "mods/iceberg.pw.toml"
@@ -3724,6 +3736,10 @@ hash = "15a416bd94c832989f0341b93fc88fb3947285c954c767c4c4f9952e33659ccb"
 metafile = true
 
 [[files]]
+file = "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar"
+hash = "5b8107cf01128523233287d9b0789f743f9d6186bda651de838e02350b311828"
+
+[[files]]
 file = "mods/open-parties-and-claims.pw.toml"
 hash = "9bc581a73855a1dbd2b40147e8259eec7e863b0586aee5d3f9be5dba98a19967"
 metafile = true
@@ -3857,6 +3873,10 @@ metafile = true
 file = "mods/skin-layers-3d.pw.toml"
 hash = "137e875fa7e402193fda0023fbae412d6a4be3e3275e52e6ec37dbb9ee241cb6"
 metafile = true
+
+[[files]]
+file = "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+hash = "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"

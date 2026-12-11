@@ -1,0 +1,13 @@
+name = "DnDesires & IEngineering Compat"
+filename = "DnDesires-IE-Compat-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EgR4AgAB/versions/PM2MwEMg/DnDesires-IE-Compat-1.21.1-1.0.4.jar"
+hash-format = "sha512"
+hash = "77d96c8dc064fd720faff91387de3e58665236215d011812ec4b5a3d1be6680f62e3d7aa6a3ade1932f7f45624b0f970034e4d1b6ad1618becc1fed03037f17c"
+
+[update]
+[update.modrinth]
+mod-id = "EgR4AgAB"
+version = "PM2MwEMg"

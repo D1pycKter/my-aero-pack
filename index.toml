@@ -1692,6 +1692,10 @@ file = "config/ftbquests/quests/lang/pt_br.snbt"
 hash = "5e4c99f06e5553181fe6eea24a54cc3d18b2a2cf768b19dc098bdfc58d5994f8"
 
 [[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "e8ea707c16f12e5c5d579dfa7e4479da841568f78d2b75d5d59024c3226b6dcf"
+
+[[files]]
 file = "config/ftbquests/quests/reward_tables/create.snbt"
 hash = "49fe7dfa067801d955ffb7f807b34d3355e5f44ee6d9f1d74062c01bd0f49174"
 
